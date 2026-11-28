@@ -54,6 +54,8 @@
             margin-bottom: 30px;
             border-radius: 0 4px 4px 0;
         }
+        .highlight-box h2 { margin-top: 0; }
+        a { color: #007acc; }
         .meta-info p {
             margin: 5px 0;
             font-size: 10pt;
@@ -183,7 +185,7 @@
                 <line x1="19" y1="12" x2="5" y2="12"></line>
                 <polyline points="12 19 5 12 12 5"></polyline>
             </svg>
-            <span id="back-home-btn-text">Regresar al inicio</span>
+            <span id="back-home-btn-text" data-i18n="backBtn">Regresar al inicio</span>
         </a>
         
         <!-- Language Selector -->
@@ -207,54 +209,134 @@
         </div>
     </div>
 
-    <h1 id="title-heading">Política de Privacidad y Eliminación de Datos</h1>
-    
+    <h1 data-i18n="heading">Política de Privacidad y Eliminación de Datos</h1>
+
     <div class="meta-info">
-        <p id="meta-app"><strong>Aplicación:</strong> MastoLand</p>
-        <p id="meta-date"><strong>Última actualización:</strong> Junio de 2026</p>
-        <p id="meta-author"><strong>Desarrollador:</strong> José Rodolfo De La Torre</p>
-        <p id="meta-contact"><strong>Contacto:</strong> rury76@gmail.com</p>
+        <p data-i18n="metaApp"><strong>Aplicación:</strong> MastoLand</p>
+        <p data-i18n="metaPlatforms"><strong>Plataformas:</strong> Android, iPhone, iPad y Mac</p>
+        <p data-i18n="metaDate"><strong>Última actualización:</strong> 28 de noviembre de 2026</p>
+        <p data-i18n="metaAuthor"><strong>Desarrollador:</strong> José Rodolfo De La Torre</p>
+        <p data-i18n="metaContact"><strong>Contacto:</strong> <a href="mailto:rury76@gmail.com">rury76@gmail.com</a></p>
     </div>
 
-    <p id="intro-p">En <strong>MastoLand</strong>, nos tomamos muy en serio la privacidad de nuestros usuarios. Esta Política de Privacidad explica de manera transparente cómo se manejan, transmiten y eliminan los datos en nuestra aplicación móvil (Android) y de escritorio (macOS).</p>
+    <p data-i18n="intro">En <strong>MastoLand</strong> nos tomamos muy en serio la privacidad de nuestros usuarios. Esta Política de Privacidad explica qué datos maneja la aplicación, para qué los usa, con quién se comparten, cuánto tiempo se conservan y cómo puedes eliminarlos. Aplica a todas las versiones de MastoLand: Android, iPhone, iPad y Mac.</p>
 
-    <h2 id="sec-1-title">1. Naturaleza del Servicio (Aplicación de Terceros)</h2>
-    <p id="sec-1-p1">MastoLand es un cliente nativo de código abierto para la red social descentralizada y federada <strong>Mastodon</strong>. MastoLand <strong>no cuenta con servidores propios, bases de datos centralizadas ni sistemas de almacenamiento en la nube administrados por el desarrollador</strong>.</p>
-    <p id="sec-1-p2">Toda la infraestructura de la red social (registro de usuarios, almacenamiento de publicaciones, imágenes, videos y moderación de contenido) depende exclusivamente de la instancia o servidor del Fediverso en el que el usuario haya decidido registrarse de forma independiente (por ejemplo, <em>mastodon.social</em> u otros servidores públicos).</p>
+    <section>
+        <h2 data-i18n="s1t">1. Naturaleza del servicio (aplicación de terceros)</h2>
+        <div data-i18n="s1b">
+        <p>MastoLand es un cliente nativo para la red social descentralizada y federada <strong>Mastodon</strong>. MastoLand <strong>no cuenta con servidores propios, bases de datos centralizadas ni sistemas de almacenamiento en la nube administrados por el desarrollador</strong>. No es necesario crear ninguna cuenta con el desarrollador para usar la app.</p>
+        <p>Toda la infraestructura de la red social (registro de usuarios, publicaciones, imágenes, videos y moderación) depende exclusivamente de la instancia o servidor del Fediverso en el que te registraste por tu cuenta (por ejemplo, <em>mastodon.social</em>). Esa instancia es la responsable de tus datos en la red y tiene su propia política de privacidad, que puedes consultar en su sitio web.</p>
+        </div>
+    </section>
 
-    <h2 id="sec-2-title">2. Recopilación y Uso de Datos</h2>
-    
-    <h3 id="sec-2a-title">A. Datos de Autenticación</h3>
-    <p id="sec-2a-p">Para acceder a la red, la aplicación utiliza el protocolo seguro <strong>OAuth</strong>. El usuario introduce sus credenciales directamente en la pasarela web de su respectiva instancia. MastoLand solo recibe y almacena de forma local y segura un token de acceso en el dispositivo para mantener la sesión abierta. <strong>Las contraseñas nunca son vistas, procesadas ni almacenadas por el desarrollador.</strong></p>
+    <section class="highlight-box">
+        <h2 data-i18n="s2t">2. Resumen</h2>
+        <div data-i18n="s2b">
+        <ul>
+        <li>El desarrollador <strong>no recopila, no recibe y no almacena</strong> tus datos personales.</li>
+        <li><strong>Sin publicidad, sin analíticas y sin rastreo.</strong> La app no incluye SDK de publicidad ni de análisis y no vende ni comparte datos con corredores de datos.</li>
+        <li>Tus datos viajan directamente entre tu dispositivo y tu instancia de Mastodon. Solo se usan otros servicios cuando tú activas una función concreta (traducir, buscar un GIF, ver una vista previa de enlace o la sincronización en la nube), como se explica en la sección 5.</li>
+        </ul>
+        </div>
+    </section>
 
-    <h3 id="sec-2b-title">B. Contenido Multimedia (Fotos y Videos)</h3>
-    <ul>
-        <li id="sec-2b-li1"><strong>Recopilación en tránsito:</strong> Cuando el usuario decide redactar una nueva publicación o responder a un hilo e incluye imágenes o videos de su galería, MastoLand procesa dichos archivos con el único propósito de transmitirlos mediante conexiones seguras (HTTPS) a la API del servidor de Mastodon del usuario.</li>
-        <li id="sec-2b-li2"><strong>Finalidad:</strong> Estos archivos se recopilan exclusivamente para la <strong>Funcionalidad de la app</strong> (permitir al usuario compartir contenido multimedia en su Timeline). No se utilizan para publicidad, analíticas ni personalización de perfiles.</li>
-    </ul>
+    <section>
+        <h2 data-i18n="s3t">3. Datos que maneja la aplicación</h2>
+        <div data-i18n="s3b">
+        <h3>A. Datos de autenticación</h3>
+        <p>Para iniciar sesión, la app usa el protocolo seguro <strong>OAuth</strong>: introduces tus credenciales directamente en la página web de tu instancia. MastoLand solo recibe un token de acceso, que se guarda cifrado en el dispositivo (en el <strong>Llavero (Keychain)</strong> de Apple en iPhone, iPad y Mac, y en el almacenamiento cifrado de Android). El token no se sincroniza con ninguna nube. <strong>El desarrollador nunca ve, procesa ni almacena tu contraseña.</strong></p>
+        <h3>B. Contenido que publicas</h3>
+        <p>Los textos, fotos, videos, audio, encuestas y mensajes que publicas se envían únicamente a tu instancia de Mastodon por HTTPS, con el único fin de publicarlos. Mientras una publicación se está subiendo, se guarda un borrador temporal en el dispositivo para poder reintentarla si falla; se elimina al publicarse o al descartarla.</p>
+        <h3>C. Datos guardados en el dispositivo</h3>
+        <p>Para que la app sea rápida y funcione sin conexión, se guarda localmente: una caché de publicaciones e imágenes, la lista de cuentas configuradas (nombre de usuario, instancia, avatar y biografía), tus preferencias (tema, tipografía, pestañas, notificaciones) y la posición de lectura de cada timeline. Estos datos no salen de tu dispositivo, salvo la sincronización opcional descrita en la sección 5.</p>
+        </div>
+    </section>
 
-    <h2 id="sec-3-title">3. Seguridad de los Datos</h2>
-    <p id="sec-3-p">Todos los datos transmitidos por MastoLand hacia el Fediverso se encriptan obligatoriamente en tránsito utilizando el protocolo de seguridad <strong>HTTPS (TLS)</strong>, impidiendo que terceros puedan interceptar la información del usuario o sus archivos multimedia.</p>
+    <section>
+        <h2 data-i18n="s4t">4. Permisos del dispositivo</h2>
+        <div data-i18n="s4b">
+        <p>La app solo pide permisos cuando usas la función correspondiente y puedes retirarlos en cualquier momento desde los Ajustes del sistema:</p>
+        <ul>
+        <li><strong>Cámara y fotos:</strong> para adjuntar imágenes y videos a tus publicaciones. En iPhone, iPad y Mac solo se accede a los elementos que eliges.</li>
+        <li><strong>Micrófono:</strong> para grabar audio que quieras publicar.</li>
+        <li><strong>Notificaciones:</strong> para avisarte de menciones, favoritos e impulsos. Las genera el propio dispositivo consultando periódicamente tu instancia; no pasan por ningún servidor del desarrollador.</li>
+        </ul>
+        <p>Ninguno de estos permisos se usa para publicidad, analíticas ni para crear perfiles.</p>
+        </div>
+    </section>
 
-    <h2 id="sec-4-title">4. Política de Eliminación de Datos (Data Deletion)</h2>
-    <p id="sec-4-intro-p">En cumplimiento con las directrices de seguridad de las tiendas de aplicaciones Google Play y Apple App Store, garantizamos que los usuarios tienen el control absoluto sobre la eliminación de sus datos a través de dos mecanismos:</p>
+    <section>
+        <h2 data-i18n="s5t">5. Servicios de terceros</h2>
+        <div data-i18n="s5b">
+        <p>Además de tu instancia de Mastodon, la app se comunica con los siguientes servicios solo cuando usas la función indicada. En ningún caso se envía tu token, tu contraseña ni un identificador de tu cuenta:</p>
+        <ul>
+        <li><strong>Traducción (Google Translate):</strong> al pulsar «Traducir», el texto de esa publicación se envía al servicio de traducción de Google para obtener la traducción. La detección del idioma se hace en el propio dispositivo.</li>
+        <li><strong>GIFs (KLIPY en iPhone, iPad y Mac; GIPHY en Android):</strong> al buscar un GIF, los términos de búsqueda se envían a ese proveedor para mostrar resultados.</li>
+        <li><strong>Vistas previas de enlaces:</strong> cuando una publicación contiene un enlace sin tarjeta, la app descarga la página enlazada para mostrar su título e imagen. Como al abrirla en un navegador, ese sitio web puede ver tu dirección IP.</li>
+        <li><strong>Apple iCloud (iPhone, iPad y Mac):</strong> la lista de cuentas configuradas (nombre de usuario, instancia, avatar, biografía y contadores) se sincroniza en tu base de datos privada de iCloud para que aparezca en tus otros dispositivos Apple. El desarrollador no tiene acceso a ella y los tokens de acceso nunca se sincronizan. Puedes desactivarlo en Ajustes › [tu nombre] › iCloud.</li>
+        <li><strong>Google Drive (Android, opcional):</strong> si usas la copia de seguridad, tus preferencias se guardan en tu propia cuenta de Google Drive. El desarrollador no tiene acceso a ella.</li>
+        </ul>
+        <p>Cada uno de estos servicios trata los datos según su propia política de privacidad. Solo se les envía lo estrictamente necesario para la función que solicitaste.</p>
+        </div>
+    </section>
 
-    <h3 id="sec-4a-title">A. Eliminación de Datos Locales (En el Dispositivo)</h3>
-    <p id="sec-4a-p">El usuario puede solicitar la eliminación inmediata de todos los datos almacenados localmente por la aplicación (tokens de acceso, cachés temporales y base de datos local de Room) realizando cualquiera de las siguientes acciones:</p>
-    <ul>
-        <li id="sec-4a-li1">Ir al menú de configuración dentro de MastoLand y pulsar en <strong>"Cerrar Sesión"</strong>.</li>
-        <li id="sec-4a-li2">Desinstalar la aplicación del dispositivo o borrar los datos de almacenamiento desde los Ajustes del Sistema Operativo (Android/macOS).</li>
-    </ul>
+    <section>
+        <h2 data-i18n="s6t">6. Rastreo y publicidad</h2>
+        <div data-i18n="s6b">
+        <p>MastoLand <strong>no rastrea</strong> a sus usuarios. No combina tus datos con datos de otras apps o sitios web con fines publicitarios, no comparte datos con corredores de datos y no usa el identificador publicitario del dispositivo. Por eso la app no muestra la solicitud de «Permitir que la app rastree tu actividad» de Apple.</p>
+        </div>
+    </section>
 
-    <h3 id="sec-4b-title">B. Eliminación de Datos en la Red (En el Servidor o Instancia)</h3>
-    <p id="sec-4b-p">Dado que las publicaciones, imágenes, videos e información del perfil residen en los servidores descentralizados de Mastodon y no bajo el control directo de MastoLand:</p>
-    <ul>
-        <li id="sec-4b-li1">El usuario puede borrar publicaciones individuales de forma directa desde la interfaz de la aplicación, lo que disparará de inmediato la orden de eliminación a la API del servidor federado.</li>
-        <li id="sec-4b-li2">Para una eliminación definitiva de la cuenta y de todo el historial multimedia asociado en el Fediverso, el usuario debe acceder de forma externa al panel web de la instancia de Mastodon donde se registró originalmente y solicitar la baja definitiva desde la configuración de su perfil.</li>
-    </ul>
+    <section>
+        <h2 data-i18n="s7t">7. Seguridad de los datos</h2>
+        <div data-i18n="s7b">
+        <p>Todos los datos que MastoLand transmite viajan cifrados mediante <strong>HTTPS (TLS)</strong>. Los tokens de acceso se guardan con el almacenamiento seguro del sistema operativo (Llavero de Apple o almacenamiento cifrado de Android) y nunca se escriben en registros ni en archivos de diagnóstico.</p>
+        </div>
+    </section>
 
-    <h2 id="sec-5-title">5. Cambios a esta Política</h2>
-    <p id="sec-5-p">Nos reservamos el derecho de actualizar esta política para reflejar cambios tecnológicos o normativos en las tiendas de aplicaciones. Se recomienda revisar esta página periódicamente.</p>
+    <section id="data-deletion">
+        <h2 data-i18n="s8t">8. Conservación y eliminación de datos</h2>
+        <div data-i18n="s8b">
+        <p>Los datos locales se conservan solo mientras la cuenta esté configurada en la app o hasta que los borres. Tienes control total sobre su eliminación:</p>
+        <h3>A. Datos en el dispositivo</h3>
+        <ul>
+        <li><strong>iPhone, iPad y Mac:</strong> en la pantalla <strong>Cuentas configuradas</strong>, pulsa el icono de papelera de una cuenta y confirma. Se eliminan su token del Llavero y la cuenta de la lista (también de iCloud). «Cerrar sesión» en Ajustes solo desactiva la sesión y conserva la cuenta para volver a entrar con un toque.</li>
+        <li><strong>Android:</strong> en Ajustes, pulsa «Cerrar sesión», o borra los datos de la app desde los Ajustes del sistema.</li>
+        <li><strong>Caché:</strong> en Ajustes › Caché puedes vaciar las publicaciones e imágenes guardadas.</li>
+        <li><strong>Desinstalar la app</strong> elimina sus datos locales del dispositivo. En iPhone, iPad y Mac el sistema puede conservar los tokens del Llavero, así que elimina antes tus cuentas en la app.</li>
+        </ul>
+        <h3>B. Datos en iCloud o Google Drive</h3>
+        <p>Al eliminar una cuenta en la app, también se elimina de iCloud. Puedes borrar todos los datos de MastoLand en iCloud desde Ajustes › [tu nombre] › iCloud › Gestionar almacenamiento, y la copia de Android desde tu cuenta de Google Drive.</p>
+        <h3>C. Revocar el acceso de la app</h3>
+        <p>Puedes retirar en cualquier momento el permiso de MastoLand desde la web de tu instancia (Preferencias › Cuenta › Aplicaciones autorizadas). El token deja de funcionar de inmediato.</p>
+        <h3>D. Datos en tu instancia de Mastodon</h3>
+        <ul>
+        <li>Puedes borrar tus publicaciones desde la propia app; la orden de eliminación se envía de inmediato a tu instancia.</li>
+        <li>MastoLand no crea cuentas: tu cuenta de Mastodon pertenece a tu instancia. Para eliminarla de forma definitiva junto con todo su contenido, entra en la web de tu instancia y solicita la baja desde la configuración de tu perfil.</li>
+        </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2 data-i18n="s9t">9. Menores de edad</h2>
+        <div data-i18n="s9b">
+        <p>MastoLand no está dirigida a menores de 13 años y el desarrollador no recopila datos de nadie, incluidos menores. Cada instancia de Mastodon fija su propia edad mínima de registro en sus normas.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2 data-i18n="s10t">10. Tus derechos</h2>
+        <div data-i18n="s10b">
+        <p>Dependiendo de dónde vivas (por ejemplo, el RGPD en la Unión Europea o la legislación de protección de datos de tu país), puedes tener derecho a acceder, corregir, exportar o eliminar tus datos. Como el desarrollador no conserva datos personales, la mayoría de estas solicitudes deben dirigirse a tu instancia de Mastodon, que puede exportar o borrar tu cuenta. Para cualquier duda sobre la app, escríbenos a <a href="mailto:rury76@gmail.com">rury76@gmail.com</a>.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2 data-i18n="s11t">11. Cambios a esta política</h2>
+        <div data-i18n="s11b">
+        <p>Podemos actualizar esta política para reflejar cambios en la app o en la normativa. Indicaremos la fecha de la última actualización al principio de esta página y, si el cambio es importante, lo avisaremos dentro de la app.</p>
+        </div>
+    </section>
 </div>
 
 <!-- Core Privacy Script -->

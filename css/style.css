@@ -946,7 +946,24 @@ body.light-theme .gdrive-status-screen {
 .download-center-container {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
     width: 100%;
+}
+
+.download-center-container .download-box-playstore {
+    flex: 1 1 320px;
+    display: flex;
+    flex-direction: column;
+}
+
+.download-center-container .btn-playstore-cta {
+    margin-top: auto;
+}
+
+.btn-coming-soon {
+    opacity: 0.6;
+    cursor: default;
 }
 
 .download-box-playstore {
