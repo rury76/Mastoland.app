@@ -58,7 +58,7 @@ const PRIVACY_TRANSLATIONS = {
         s8b: `<p>Los datos locales se conservan solo mientras la cuenta esté configurada en la app o hasta que los borres. Tienes control total sobre su eliminación:</p>
 <h3>A. Datos en el dispositivo</h3>
 <ul>
-<li><strong>iPhone, iPad y Mac:</strong> en la pantalla <strong>Cuentas configuradas</strong>, pulsa el icono de papelera de una cuenta y confirma. Se eliminan su token del Llavero y la cuenta de la lista (también de iCloud). «Cerrar sesión» en Ajustes solo desactiva la sesión y conserva la cuenta para volver a entrar con un toque.</li>
+<li><strong>iPhone, iPad y Mac:</strong> en la pantalla <strong>Cuentas configuradas</strong>, pulsa el icono de papelera de una cuenta y confirma. Se eliminan su token del Llavero y la cuenta de la lista (también de iCloud). «Salir» en Ajustes solo desactiva la sesión y conserva la cuenta para volver a entrar con un toque.</li>
 <li><strong>Android:</strong> en Ajustes, pulsa «Cerrar sesión», o borra los datos de la app desde los Ajustes del sistema.</li>
 <li><strong>Caché:</strong> en Ajustes › Caché puedes vaciar las publicaciones e imágenes guardadas.</li>
 <li><strong>Desinstalar la app</strong> elimina sus datos locales del dispositivo. En iPhone, iPad y Mac el sistema puede conservar los tokens del Llavero, así que elimina antes tus cuentas en la app.</li>
@@ -132,7 +132,7 @@ const PRIVACY_TRANSLATIONS = {
         s8b: `<p>Local data is kept only while the account is configured in the app or until you delete it. You are fully in control of deleting it:</p>
 <h3>A. Data on the device</h3>
 <ul>
-<li><strong>iPhone, iPad and Mac:</strong> on the <strong>Configured accounts</strong> screen, tap the trash icon next to an account and confirm. Its token is removed from the Keychain and the account is removed from the list (including iCloud). "Log out" in Settings only deactivates the session and keeps the account so you can sign back in with one tap.</li>
+<li><strong>iPhone, iPad and Mac:</strong> on the <strong>Configured accounts</strong> screen, tap the trash icon next to an account and confirm. Its token is removed from the Keychain and the account is removed from the list (including iCloud). "Exit" in Settings only deactivates the session and keeps the account so you can sign back in with one tap.</li>
 <li><strong>Android:</strong> tap "Log out" in Settings, or clear the app's data in the system Settings.</li>
 <li><strong>Cache:</strong> in Settings › Cache you can clear saved posts and images.</li>
 <li><strong>Uninstalling the app</strong> removes its local data from the device. On iPhone, iPad and Mac the system may keep Keychain tokens, so delete your accounts in the app first.</li>
@@ -206,7 +206,7 @@ const PRIVACY_TRANSLATIONS = {
         s8b: `<p>Lokale Daten werden nur gespeichert, solange das Konto in der App eingerichtet ist oder bis du sie löschst. Du hast die volle Kontrolle über die Löschung:</p>
 <h3>A. Daten auf dem Gerät</h3>
 <ul>
-<li><strong>iPhone, iPad und Mac:</strong> Tippe auf dem Bildschirm <strong>Eingerichtete Konten</strong> auf das Papierkorbsymbol eines Kontos und bestätige. Sein Token wird aus dem Schlüsselbund und das Konto aus der Liste entfernt (auch aus iCloud). „Abmelden“ in den Einstellungen deaktiviert nur die Sitzung und behält das Konto, damit du dich mit einem Tippen wieder anmelden kannst.</li>
+<li><strong>iPhone, iPad und Mac:</strong> Tippe auf dem Bildschirm <strong>Eingerichtete Konten</strong> auf das Papierkorbsymbol eines Kontos und bestätige. Sein Token wird aus dem Schlüsselbund und das Konto aus der Liste entfernt (auch aus iCloud). „Exit“ in den Einstellungen deaktiviert nur die Sitzung und behält das Konto, damit du dich mit einem Tippen wieder anmelden kannst.</li>
 <li><strong>Android:</strong> Tippe in den Einstellungen auf „Abmelden“ oder lösche die App-Daten in den Systemeinstellungen.</li>
 <li><strong>Cache:</strong> Unter Einstellungen › Cache kannst du gespeicherte Beiträge und Bilder löschen.</li>
 <li><strong>Das Deinstallieren der App</strong> entfernt ihre lokalen Daten vom Gerät. Auf iPhone, iPad und Mac kann das System Schlüsselbund-Tokens behalten; lösche daher zuerst deine Konten in der App.</li>
@@ -280,7 +280,7 @@ const PRIVACY_TRANSLATIONS = {
         s8b: `<p>Les données locales ne sont conservées que tant que le compte est configuré dans l'application ou jusqu'à ce que vous les supprimiez. Vous gardez le contrôle total de leur suppression :</p>
 <h3>A. Données sur l'appareil</h3>
 <ul>
-<li><strong>iPhone, iPad et Mac :</strong> sur l'écran <strong>Comptes configurés</strong>, touchez l'icône de corbeille d'un compte et confirmez. Son jeton est supprimé du trousseau et le compte est retiré de la liste (y compris d'iCloud). « Se déconnecter » dans les Réglages désactive seulement la session et conserve le compte pour vous reconnecter d'un toucher.</li>
+<li><strong>iPhone, iPad et Mac :</strong> sur l'écran <strong>Comptes configurés</strong>, touchez l'icône de corbeille d'un compte et confirmez. Son jeton est supprimé du trousseau et le compte est retiré de la liste (y compris d'iCloud). « Exit » dans les Réglages désactive seulement la session et conserve le compte pour vous reconnecter d'un toucher.</li>
 <li><strong>Android :</strong> touchez « Se déconnecter » dans les Réglages, ou effacez les données de l'application dans les Paramètres du système.</li>
 <li><strong>Cache :</strong> dans Réglages › Cache, vous pouvez vider les publications et images enregistrées.</li>
 <li><strong>Désinstaller l'application</strong> supprime ses données locales de l'appareil. Sur iPhone, iPad et Mac, le système peut conserver les jetons du trousseau : supprimez d'abord vos comptes dans l'application.</li>
@@ -354,7 +354,7 @@ const PRIVACY_TRANSLATIONS = {
         s8b: `<p>ローカルデータは、アカウントがアプリに設定されている間、または削除するまでの間のみ保存されます。削除は完全にユーザーが管理できます。</p>
 <h3>A. デバイス上のデータ</h3>
 <ul>
-<li><strong>iPhone・iPad・Mac:</strong>「設定済みアカウント」画面でアカウントのゴミ箱アイコンをタップして確認すると、キーチェーンのトークンが削除され、アカウントが一覧（iCloudを含む）から削除されます。設定の「ログアウト」はセッションを無効にするだけで、ワンタップで再ログインできるようアカウントは残ります。</li>
+<li><strong>iPhone・iPad・Mac:</strong>「設定済みアカウント」画面でアカウントのゴミ箱アイコンをタップして確認すると、キーチェーンのトークンが削除され、アカウントが一覧（iCloudを含む）から削除されます。設定の「Exit」はセッションを無効にするだけで、ワンタップで再ログインできるようアカウントは残ります。</li>
 <li><strong>Android:</strong> 設定で「ログアウト」をタップするか、システム設定からアプリのデータを消去します。</li>
 <li><strong>キャッシュ:</strong> 設定 › キャッシュ で保存された投稿や画像を消去できます。</li>
 <li><strong>アプリをアンインストール</strong>すると、デバイス上のローカルデータが削除されます。iPhone・iPad・Macではキーチェーンのトークンがシステムに残る場合があるため、先にアプリでアカウントを削除してください。</li>
@@ -428,7 +428,7 @@ const PRIVACY_TRANSLATIONS = {
         s8b: `<p>Os dados locais são mantidos apenas enquanto a conta estiver configurada no app ou até que você os exclua. Você tem controle total sobre a exclusão:</p>
 <h3>A. Dados no dispositivo</h3>
 <ul>
-<li><strong>iPhone, iPad e Mac:</strong> na tela <strong>Contas configuradas</strong>, toque no ícone de lixeira de uma conta e confirme. O token é removido das Chaves e a conta sai da lista (inclusive do iCloud). «Sair» nos Ajustes apenas desativa a sessão e mantém a conta para entrar de novo com um toque.</li>
+<li><strong>iPhone, iPad e Mac:</strong> na tela <strong>Contas configuradas</strong>, toque no ícone de lixeira de uma conta e confirme. O token é removido das Chaves e a conta sai da lista (inclusive do iCloud). «Exit» nos Ajustes apenas desativa a sessão e mantém a conta para entrar de novo com um toque.</li>
 <li><strong>Android:</strong> toque em «Sair da conta» nos Ajustes ou apague os dados do app nas Configurações do sistema.</li>
 <li><strong>Cache:</strong> em Ajustes › Cache você pode limpar as publicações e imagens salvas.</li>
 <li><strong>Desinstalar o app</strong> remove os dados locais do dispositivo. No iPhone, iPad e Mac o sistema pode manter os tokens das Chaves, por isso exclua antes suas contas no app.</li>
