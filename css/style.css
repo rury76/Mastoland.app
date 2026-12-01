@@ -961,6 +961,12 @@ body.light-theme .gdrive-status-screen {
     margin-top: auto;
 }
 
+.btn-coming-soon {
+    opacity: 0.6;
+    cursor: default;
+    pointer-events: none;
+}
+
 .appstore-badge-link {
     display: inline-flex;
     margin-top: auto;
