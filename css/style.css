@@ -961,9 +961,22 @@ body.light-theme .gdrive-status-screen {
     margin-top: auto;
 }
 
-.btn-coming-soon {
-    opacity: 0.6;
-    cursor: default;
+.appstore-badge-link {
+    display: inline-flex;
+    margin-top: auto;
+    align-self: flex-start;
+    transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.appstore-badge-link:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.appstore-badge-img {
+    height: 54px;
+    width: auto;
+    display: block;
 }
 
 .download-box-playstore {
