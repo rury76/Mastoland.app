@@ -186,7 +186,7 @@ document.addEventListener('DOMContentLoaded', () => {
             playstoreBtn: "Disponible en Google Play",
             appstoreTitle: "MastoLand para iPhone, iPad y Mac",
             appstoreDesc: "App nativa con diseño Liquid Glass para iPhone y iPad, también disponible en Mac con Apple Silicon. Requiere iOS 27 o posterior.",
-            appstoreBtn: "Próximamente en el App Store",
+            appstoreBtn: "Descárgalo en el App Store",
             footerBrandDesc: "Un cliente nativo de Mastodon para Android, iPhone, iPad y Mac, rápido y fluido. Desarrollado pensando en el usuario y su privacidad.",
             footerNavTitle: "Navegación",
             footerLegalTitle: "Legal",
@@ -242,7 +242,7 @@ document.addEventListener('DOMContentLoaded', () => {
             playstoreBtn: "Available on Google Play",
             appstoreTitle: "MastoLand for iPhone, iPad and Mac",
             appstoreDesc: "Native app with Liquid Glass design for iPhone and iPad, also available on Apple silicon Macs. Requires iOS 27 or later.",
-            appstoreBtn: "Coming soon to the App Store",
+            appstoreBtn: "Download on the App Store",
             footerBrandDesc: "A fast, fluid native Mastodon client for Android, iPhone, iPad and Mac. Built with users and their privacy in mind.",
             footerNavTitle: "Navigation",
             footerLegalTitle: "Legal",
@@ -298,7 +298,7 @@ document.addEventListener('DOMContentLoaded', () => {
             playstoreBtn: "Auf Google Play verfügbar",
             appstoreTitle: "MastoLand für iPhone, iPad und Mac",
             appstoreDesc: "Native App im Liquid-Glass-Design für iPhone und iPad, auch auf Macs mit Apple Silicon verfügbar. Erfordert iOS 27 oder neuer.",
-            appstoreBtn: "Bald im App Store",
+            appstoreBtn: "Laden im App Store",
             footerBrandDesc: "Ein schneller, flüssiger nativer Mastodon-Client für Android, iPhone, iPad und Mac. Entwickelt mit Blick auf Nutzer und ihre Privatsphäre.",
             footerNavTitle: "Navigation",
             footerLegalTitle: "Rechtliches",
@@ -354,7 +354,7 @@ document.addEventListener('DOMContentLoaded', () => {
             playstoreBtn: "Disponible sur Google Play",
             appstoreTitle: "MastoLand pour iPhone, iPad et Mac",
             appstoreDesc: "Application native au design Liquid Glass pour iPhone et iPad, également disponible sur les Mac avec puce Apple. Nécessite iOS 27 ou ultérieur.",
-            appstoreBtn: "Bientôt sur l'App Store",
+            appstoreBtn: "Télécharger dans l'App Store",
             footerBrandDesc: "Un client Mastodon natif, rapide et fluide pour Android, iPhone, iPad et Mac. Conçu en pensant aux utilisateurs et à leur vie privée.",
             footerNavTitle: "Navigation",
             footerLegalTitle: "Mentions légales",
@@ -410,7 +410,7 @@ document.addEventListener('DOMContentLoaded', () => {
             playstoreBtn: "Google Play で入手可能",
             appstoreTitle: "iPhone・iPad・Mac版 MastoLand",
             appstoreDesc: "Liquid Glassデザインを採用したiPhone・iPad向けネイティブアプリ。Appleシリコン搭載のMacでも利用できます。iOS 27以降が必要です。",
-            appstoreBtn: "App Storeで近日公開",
+            appstoreBtn: "App Storeからダウンロード",
             footerBrandDesc: "Android、iPhone、iPad、Mac向けの高速でなめらかなネイティブMastodonクライアント。ユーザーとそのプライバシーを第一に開発されています。",
             footerNavTitle: "ナビゲーション",
             footerLegalTitle: "規約・ポリシー",
@@ -466,7 +466,7 @@ document.addEventListener('DOMContentLoaded', () => {
             playstoreBtn: "Disponível no Google Play",
             appstoreTitle: "MastoLand para iPhone, iPad e Mac",
             appstoreDesc: "App nativo com design Liquid Glass para iPhone e iPad, também disponível em Macs com Apple Silicon. Requer iOS 27 ou posterior.",
-            appstoreBtn: "Em breve na App Store",
+            appstoreBtn: "Baixar na App Store",
             footerBrandDesc: "Um cliente nativo do Mastodon para Android, iPhone, iPad e Mac, rápido e fluido. Desenvolvido pensando no usuário e na sua privacidade.",
             footerNavTitle: "Navegação",
             footerLegalTitle: "Legal",
@@ -537,7 +537,6 @@ document.addEventListener('DOMContentLoaded', () => {
             'btn-download-playstore-text': dict.playstoreBtn,
             'appstore-box-title': dict.appstoreTitle,
             'appstore-box-desc': dict.appstoreDesc,
-            'btn-download-appstore-text': dict.appstoreBtn,
             'footer-brand-desc': dict.footerBrandDesc,
             'footer-nav-title': dict.footerNavTitle,
             'footer-legal-title': dict.footerLegalTitle,
@@ -547,6 +546,13 @@ document.addEventListener('DOMContentLoaded', () => {
             'footer-copyright': dict.footerCopyright
         };
         
+        // Official App Store badge in the page language (Apple artwork, stored in img/badges).
+        const appStoreBadge = document.getElementById('appstore-badge-img');
+        if (appStoreBadge) {
+            appStoreBadge.src = `img/badges/appstore-${translations[lang] ? lang : 'en'}.svg`;
+            appStoreBadge.alt = dict.appstoreBtn;
+        }
+
         Object.entries(elementsMapping).forEach(([id, text]) => {
             const el = document.getElementById(id);
             if (el) {
