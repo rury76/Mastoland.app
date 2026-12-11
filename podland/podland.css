@@ -1,0 +1,89 @@
+/* PodLand pages (support + privacy). Self-contained: doesn't use MastoLand's CSS/JS. */
+:root {
+    --accent: #f95a3b;
+    --accent-soft: rgba(249, 90, 59, 0.12);
+    --bg: #fbf9f8;
+    --surface: #ffffff;
+    --text: #1c1b1f;
+    --muted: #6b6870;
+    --border: #ebe7e4;
+    --radius: 20px;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #121114;
+        --surface: #1d1c20;
+        --text: #f3f1f4;
+        --muted: #a9a5ad;
+        --border: #2d2b31;
+        --accent-soft: rgba(249, 90, 59, 0.18);
+    }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+a { color: var(--accent); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+/* Language: only the active language's blocks are shown. */
+html[data-lang="es"] [lang="en"]:not(html),
+html[data-lang="en"] [lang="es"]:not(html) { display: none !important; }
+
+header.top {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 0;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 1.15rem; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.lang-switch { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 4px; }
+.lang-switch button {
+    border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 0.85rem; font-weight: 600;
+    padding: 4px 12px; border-radius: 999px; cursor: pointer;
+}
+.lang-switch button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+
+.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; padding: 32px 0 48px; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.02em; }
+.hero p.lead { font-size: 1.15rem; color: var(--muted); margin: 0 0 24px; }
+.hero .shots { display: flex; gap: 14px; justify-content: center; }
+.hero .shots img { width: 46%; max-width: 200px; border-radius: 24px; border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(0,0,0,0.12); }
+.hero .shots img:last-child { margin-top: 40px; }
+.badge-soon { display: inline-block; background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 0.9rem; padding: 8px 16px; border-radius: 999px; }
+
+section { padding: 8px 0 40px; }
+section h2 { font-size: 1.6rem; margin: 0 0 16px; letter-spacing: -0.01em; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+.contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.contact p { margin: 0; color: var(--muted); }
+.btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 999px; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.features .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.features .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+details { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 20px; margin-bottom: 10px; }
+details summary { cursor: pointer; font-weight: 600; }
+details p, details ol, details ul { color: var(--muted); margin: 10px 0 0; }
+
+footer.bottom { border-top: 1px solid var(--border); padding: 24px 0 40px; color: var(--muted); font-size: 0.9rem; }
+footer.bottom .links { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 8px; }
+
+/* Privacy policy */
+.policy h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 16px 0 8px; letter-spacing: -0.02em; }
+.policy .meta { background: var(--accent-soft); border-radius: 16px; padding: 16px 20px; margin: 20px 0 28px; font-size: 0.95rem; }
+.policy .meta p { margin: 2px 0; }
+.policy h2 { font-size: 1.25rem; margin: 32px 0 8px; }
+.policy h3 { font-size: 1.02rem; margin: 18px 0 4px; }
+.policy p, .policy li { color: var(--text); }
+.policy .summary { border-left: 4px solid var(--accent); padding-left: 16px; }
+
+@media (max-width: 720px) {
+    .hero { grid-template-columns: 1fr; padding-top: 8px; }
+    .hero .shots { order: -1; }
+}
