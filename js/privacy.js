@@ -12,7 +12,7 @@ const PRIVACY_TRANSLATIONS = {
         heading: "Política de Privacidad y Eliminación de Datos",
         metaApp: "<strong>Aplicación:</strong> MastoLand",
         metaPlatforms: "<strong>Plataformas:</strong> Android, iPhone, iPad y Mac",
-        metaDate: "<strong>Última actualización:</strong> 28 de noviembre de 2026",
+        metaDate: "<strong>Última actualización:</strong> 24 de diciembre de 2026",
         metaAuthor: "<strong>Desarrollador:</strong> José Rodolfo De La Torre",
         metaContact: "<strong>Contacto:</strong> <a href=\"mailto:rury76@gmail.com\">rury76@gmail.com</a>",
         intro: "En <strong>MastoLand</strong> nos tomamos muy en serio la privacidad de nuestros usuarios. Esta Política de Privacidad explica qué datos maneja la aplicación, para qué los usa, con quién se comparten, cuánto tiempo se conservan y cómo puedes eliminarlos. Aplica a todas las versiones de MastoLand: Android, iPhone, iPad y Mac.",
@@ -43,7 +43,7 @@ const PRIVACY_TRANSLATIONS = {
         s5t: "5. Servicios de terceros",
         s5b: `<p>Además de tu instancia de Mastodon, la app se comunica con los siguientes servicios solo cuando usas la función indicada. En ningún caso se envía tu token, tu contraseña ni un identificador de tu cuenta:</p>
 <ul>
-<li><strong>Traducción (Google Translate):</strong> al pulsar «Traducir», el texto de esa publicación se envía al servicio de traducción de Google para obtener la traducción. La detección del idioma se hace en el propio dispositivo.</li>
+<li><strong>Traducción:</strong> en iPhone, iPad y Mac, a partir de la versión 1.0.4, el texto se traduce en el dispositivo mediante Apple Translation. Si no es posible, MastoLand solicita la traducción a tu propia instancia de Mastodon, si esta admite la función, enviando el identificador de la publicación y el idioma de destino. MastoLand no envía directamente el texto a Google en estas versiones; la traducción realizada por tu instancia se rige por su política de privacidad. En Android y en las versiones de Apple anteriores a 1.0.4, al pulsar «Traducir», el texto de la publicación se envía al servicio de traducción de Google.</li>
 <li><strong>GIFs (KLIPY en iPhone, iPad y Mac; GIPHY en Android):</strong> al buscar un GIF, los términos de búsqueda se envían a ese proveedor para mostrar resultados.</li>
 <li><strong>Vistas previas de enlaces:</strong> cuando una publicación contiene un enlace sin tarjeta, la app descarga la página enlazada para mostrar su título e imagen. Como al abrirla en un navegador, ese sitio web puede ver tu dirección IP.</li>
 <li><strong>Apple iCloud (iPhone, iPad y Mac):</strong> la lista de cuentas configuradas (nombre de usuario, instancia, avatar, biografía y contadores) se sincroniza en tu base de datos privada de iCloud para que aparezca en tus otros dispositivos Apple. El desarrollador no tiene acceso a ella y los tokens de acceso nunca se sincronizan. Puedes desactivarlo en Ajustes › [tu nombre] › iCloud.</li>
@@ -86,7 +86,7 @@ const PRIVACY_TRANSLATIONS = {
         heading: "Privacy Policy & Data Deletion",
         metaApp: "<strong>Application:</strong> MastoLand",
         metaPlatforms: "<strong>Platforms:</strong> Android, iPhone, iPad and Mac",
-        metaDate: "<strong>Last updated:</strong> November 28, 2026",
+        metaDate: "<strong>Last updated:</strong> December 24, 2026",
         metaAuthor: "<strong>Developer:</strong> José Rodolfo De La Torre",
         metaContact: "<strong>Contact:</strong> <a href=\"mailto:rury76@gmail.com\">rury76@gmail.com</a>",
         intro: "At <strong>MastoLand</strong>, we take our users' privacy very seriously. This Privacy Policy explains what data the app handles, what it is used for, who it is shared with, how long it is kept and how you can delete it. It applies to every version of MastoLand: Android, iPhone, iPad and Mac.",
@@ -117,7 +117,7 @@ const PRIVACY_TRANSLATIONS = {
         s5t: "5. Third-Party Services",
         s5b: `<p>Besides your Mastodon instance, the app talks to the following services only when you use the feature described. Your token, password or an identifier of your account are never sent:</p>
 <ul>
-<li><strong>Translation (Google Translate):</strong> when you tap "Translate", the text of that post is sent to Google's translation service to get the translation. Language detection happens on the device.</li>
+<li><strong>Translation:</strong> on iPhone, iPad and Mac, starting with version 1.0.4, posts are translated on the device using Apple Translation. If that is not possible, MastoLand requests translation from your own Mastodon instance if it supports the feature, sending the post ID and target language. MastoLand does not send the text directly to Google in these versions; translation performed by your instance is governed by its privacy policy. On Android and Apple-platform versions earlier than 1.0.4, tapping "Translate" sends the post text to Google's translation service.</li>
 <li><strong>GIFs (KLIPY on iPhone, iPad and Mac; GIPHY on Android):</strong> when you search for a GIF, your search terms are sent to that provider to show results.</li>
 <li><strong>Link previews:</strong> when a post contains a link without a card, the app downloads the linked page to show its title and image. Just like opening it in a browser, that website can see your IP address.</li>
 <li><strong>Apple iCloud (iPhone, iPad and Mac):</strong> the list of configured accounts (username, instance, avatar, bio and counters) is synced to your private iCloud database so it appears on your other Apple devices. The developer has no access to it and access tokens are never synced. You can turn it off in Settings › [your name] › iCloud.</li>
@@ -160,7 +160,7 @@ const PRIVACY_TRANSLATIONS = {
         heading: "Datenschutzerklärung und Datenlöschung",
         metaApp: "<strong>Anwendung:</strong> MastoLand",
         metaPlatforms: "<strong>Plattformen:</strong> Android, iPhone, iPad und Mac",
-        metaDate: "<strong>Letzte Aktualisierung:</strong> 28. November 2026",
+        metaDate: "<strong>Letzte Aktualisierung:</strong> 24. Dezember 2026",
         metaAuthor: "<strong>Entwickler:</strong> José Rodolfo De La Torre",
         metaContact: "<strong>Kontakt:</strong> <a href=\"mailto:rury76@gmail.com\">rury76@gmail.com</a>",
         intro: "Bei <strong>MastoLand</strong> nehmen wir den Schutz der Privatsphäre unserer Nutzer sehr ernst. Diese Datenschutzerklärung erläutert, welche Daten die App verarbeitet, wofür sie verwendet werden, mit wem sie geteilt werden, wie lange sie gespeichert bleiben und wie du sie löschen kannst. Sie gilt für alle Versionen von MastoLand: Android, iPhone, iPad und Mac.",
@@ -191,7 +191,7 @@ const PRIVACY_TRANSLATIONS = {
         s5t: "5. Dienste Dritter",
         s5b: `<p>Neben deiner Mastodon-Instanz kommuniziert die App nur dann mit folgenden Diensten, wenn du die jeweilige Funktion nutzt. Dabei werden niemals dein Token, dein Passwort oder eine Kennung deines Kontos übertragen:</p>
 <ul>
-<li><strong>Übersetzung (Google Translate):</strong> Wenn du auf „Übersetzen“ tippst, wird der Text dieses Beitrags an den Übersetzungsdienst von Google gesendet. Die Spracherkennung erfolgt auf dem Gerät.</li>
+<li><strong>Übersetzung:</strong> Auf iPhone, iPad und Mac werden Beiträge ab Version 1.0.4 mit Apple Translation auf dem Gerät übersetzt. Ist das nicht möglich, fordert MastoLand die Übersetzung bei deiner eigenen Mastodon-Instanz an, sofern diese die Funktion unterstützt, und übermittelt die Beitrags-ID und die Zielsprache. MastoLand sendet den Text in diesen Versionen nicht direkt an Google; für die Übersetzung durch deine Instanz gilt deren Datenschutzerklärung. Unter Android und in Versionen für Apple-Plattformen vor 1.0.4 wird der Beitragstext beim Tippen auf „Übersetzen“ an den Übersetzungsdienst von Google gesendet.</li>
 <li><strong>GIFs (KLIPY auf iPhone, iPad und Mac; GIPHY auf Android):</strong> Bei einer GIF-Suche werden deine Suchbegriffe an diesen Anbieter gesendet, um Ergebnisse anzuzeigen.</li>
 <li><strong>Linkvorschauen:</strong> Enthält ein Beitrag einen Link ohne Vorschaukarte, lädt die App die verlinkte Seite, um Titel und Bild anzuzeigen. Wie beim Öffnen im Browser kann diese Website deine IP-Adresse sehen.</li>
 <li><strong>Apple iCloud (iPhone, iPad und Mac):</strong> Die Liste der eingerichteten Konten (Benutzername, Instanz, Avatar, Bio und Zähler) wird in deiner privaten iCloud-Datenbank synchronisiert, damit sie auf deinen anderen Apple-Geräten erscheint. Der Entwickler hat keinen Zugriff darauf, und Zugriffstokens werden nie synchronisiert. Du kannst dies unter Einstellungen › [dein Name] › iCloud deaktivieren.</li>
@@ -234,7 +234,7 @@ const PRIVACY_TRANSLATIONS = {
         heading: "Politique de confidentialité et suppression des données",
         metaApp: "<strong>Application :</strong> MastoLand",
         metaPlatforms: "<strong>Plateformes :</strong> Android, iPhone, iPad et Mac",
-        metaDate: "<strong>Dernière mise à jour :</strong> 28 novembre 2026",
+        metaDate: "<strong>Dernière mise à jour :</strong> 24 décembre 2026",
         metaAuthor: "<strong>Développeur :</strong> José Rodolfo De La Torre",
         metaContact: "<strong>Contact :</strong> <a href=\"mailto:rury76@gmail.com\">rury76@gmail.com</a>",
         intro: "Chez <strong>MastoLand</strong>, nous prenons très au sérieux la confidentialité de nos utilisateurs. Cette politique explique quelles données l'application traite, à quoi elles servent, avec qui elles sont partagées, combien de temps elles sont conservées et comment les supprimer. Elle s'applique à toutes les versions de MastoLand : Android, iPhone, iPad et Mac.",
@@ -265,7 +265,7 @@ const PRIVACY_TRANSLATIONS = {
         s5t: "5. Services tiers",
         s5b: `<p>En plus de votre instance Mastodon, l'application ne communique avec les services suivants que lorsque vous utilisez la fonction indiquée. Votre jeton, votre mot de passe ou un identifiant de votre compte ne sont jamais envoyés :</p>
 <ul>
-<li><strong>Traduction (Google Traduction) :</strong> lorsque vous touchez « Traduire », le texte de cette publication est envoyé au service de traduction de Google. La détection de la langue se fait sur l'appareil.</li>
+<li><strong>Traduction :</strong> sur iPhone, iPad et Mac, à partir de la version 1.0.4, les publications sont traduites sur l'appareil avec Apple Translation. Si cela n'est pas possible, MastoLand demande la traduction à votre propre instance Mastodon si elle prend en charge cette fonction, en envoyant l'identifiant de la publication et la langue cible. Dans ces versions, MastoLand n'envoie pas directement le texte à Google ; la traduction effectuée par votre instance est régie par sa politique de confidentialité. Sur Android et les versions pour les plateformes Apple antérieures à 1.0.4, toucher « Traduire » envoie le texte de la publication au service de traduction de Google.</li>
 <li><strong>GIF (KLIPY sur iPhone, iPad et Mac ; GIPHY sur Android) :</strong> lorsque vous recherchez un GIF, vos termes de recherche sont envoyés à ce fournisseur pour afficher les résultats.</li>
 <li><strong>Aperçus de liens :</strong> lorsqu'une publication contient un lien sans carte, l'application télécharge la page liée pour afficher son titre et son image. Comme dans un navigateur, ce site peut voir votre adresse IP.</li>
 <li><strong>Apple iCloud (iPhone, iPad et Mac) :</strong> la liste des comptes configurés (nom d'utilisateur, instance, avatar, bio et compteurs) est synchronisée dans votre base de données iCloud privée pour apparaître sur vos autres appareils Apple. Le développeur n'y a pas accès et les jetons d'accès ne sont jamais synchronisés. Vous pouvez la désactiver dans Réglages › [votre nom] › iCloud.</li>
@@ -308,7 +308,7 @@ const PRIVACY_TRANSLATIONS = {
         heading: "プライバシーポリシーとデータ削除について",
         metaApp: "<strong>アプリ:</strong> MastoLand",
         metaPlatforms: "<strong>対応プラットフォーム:</strong> Android、iPhone、iPad、Mac",
-        metaDate: "<strong>最終更新日:</strong> 2026年11月28日",
+        metaDate: "<strong>最終更新日:</strong> 2026年12月24日",
         metaAuthor: "<strong>開発者:</strong> José Rodolfo De La Torre",
         metaContact: "<strong>連絡先:</strong> <a href=\"mailto:rury76@gmail.com\">rury76@gmail.com</a>",
         intro: "<strong>MastoLand</strong>は、ユーザーのプライバシーを大切にしています。本ポリシーでは、アプリが扱うデータ、その利用目的、共有先、保存期間、および削除方法について説明します。本ポリシーはAndroid、iPhone、iPad、Mac版のすべてのMastoLandに適用されます。",
@@ -339,7 +339,7 @@ const PRIVACY_TRANSLATIONS = {
         s5t: "5. 外部サービス",
         s5b: `<p>Mastodonインスタンス以外では、ユーザーが以下の機能を使ったときにのみ各サービスと通信します。トークン、パスワード、アカウントの識別子が送信されることはありません。</p>
 <ul>
-<li><strong>翻訳（Google 翻訳）:</strong>「翻訳」をタップすると、その投稿のテキストがGoogleの翻訳サービスに送信されます。言語の判定はデバイス上で行われます。</li>
+<li><strong>翻訳：</strong>iPhone、iPad、Macでは、バージョン1.0.4以降、Apple Translationを使用して端末上で投稿を翻訳します。それができない場合、対応している利用者自身のMastodonインスタンスに投稿IDと翻訳先の言語を送信して翻訳を依頼します。これらのバージョンではMastoLandが投稿本文をGoogleに直接送信することはありません。インスタンスによる翻訳には、そのインスタンスのプライバシーポリシーが適用されます。Androidおよび1.0.4より前のAppleプラットフォーム向けバージョンでは、「翻訳」をタップすると投稿本文がGoogleの翻訳サービスに送信されます。</li>
 <li><strong>GIF（iPhone・iPad・MacではKLIPY、AndroidではGIPHY）:</strong> GIFを検索すると、検索語句が結果表示のためにそのプロバイダに送信されます。</li>
 <li><strong>リンクプレビュー:</strong> 投稿にカードのないリンクが含まれる場合、タイトルと画像を表示するためにリンク先のページを取得します。ブラウザで開く場合と同様、そのサイトにはIPアドレスが見えます。</li>
 <li><strong>Apple iCloud（iPhone・iPad・Mac）:</strong> 設定済みアカウントの一覧（ユーザー名、インスタンス、アバター、自己紹介、各種カウント）が、他のAppleデバイスでも表示されるようプライベートなiCloudデータベースに同期されます。開発者はこれにアクセスできず、アクセストークンが同期されることはありません。「設定」›［ユーザー名］›「iCloud」でオフにできます。</li>
@@ -382,7 +382,7 @@ const PRIVACY_TRANSLATIONS = {
         heading: "Política de Privacidade e Exclusão de Dados",
         metaApp: "<strong>Aplicativo:</strong> MastoLand",
         metaPlatforms: "<strong>Plataformas:</strong> Android, iPhone, iPad e Mac",
-        metaDate: "<strong>Última atualização:</strong> 28 de novembro de 2026",
+        metaDate: "<strong>Última atualização:</strong> 24 de dezembro de 2026",
         metaAuthor: "<strong>Desenvolvedor:</strong> José Rodolfo De La Torre",
         metaContact: "<strong>Contato:</strong> <a href=\"mailto:rury76@gmail.com\">rury76@gmail.com</a>",
         intro: "No <strong>MastoLand</strong>, levamos muito a sério a privacidade dos nossos usuários. Esta Política de Privacidade explica quais dados o aplicativo trata, para que são usados, com quem são compartilhados, por quanto tempo são mantidos e como você pode excluí-los. Ela se aplica a todas as versões do MastoLand: Android, iPhone, iPad e Mac.",
@@ -413,7 +413,7 @@ const PRIVACY_TRANSLATIONS = {
         s5t: "5. Serviços de terceiros",
         s5b: `<p>Além da sua instância do Mastodon, o app se comunica com os seguintes serviços apenas quando você usa a função indicada. Seu token, sua senha ou um identificador da sua conta nunca são enviados:</p>
 <ul>
-<li><strong>Tradução (Google Tradutor):</strong> ao tocar em «Traduzir», o texto daquela publicação é enviado ao serviço de tradução do Google. A detecção do idioma é feita no dispositivo.</li>
+<li><strong>Tradução:</strong> no iPhone, iPad e Mac, a partir da versão 1.0.4, as publicações são traduzidas no dispositivo com o Apple Translation. Se isso não for possível, o MastoLand solicita a tradução à sua própria instância Mastodon, caso ela ofereça essa função, enviando o ID da publicação e o idioma de destino. Nessas versões, o MastoLand não envia o texto diretamente ao Google; a tradução realizada por sua instância segue a política de privacidade dela. No Android e nas versões para plataformas Apple anteriores à 1.0.4, tocar em «Traduzir» envia o texto da publicação ao serviço de tradução do Google.</li>
 <li><strong>GIFs (KLIPY no iPhone, iPad e Mac; GIPHY no Android):</strong> ao buscar um GIF, os termos de busca são enviados a esse provedor para mostrar resultados.</li>
 <li><strong>Prévias de links:</strong> quando uma publicação contém um link sem cartão, o app baixa a página vinculada para mostrar o título e a imagem. Assim como ao abri-la em um navegador, esse site pode ver o seu endereço IP.</li>
 <li><strong>Apple iCloud (iPhone, iPad e Mac):</strong> a lista de contas configuradas (nome de usuário, instância, avatar, bio e contadores) é sincronizada no seu banco de dados privado do iCloud para aparecer nos seus outros dispositivos Apple. O desenvolvedor não tem acesso a ela e os tokens de acesso nunca são sincronizados. Você pode desativar em Ajustes › [seu nome] › iCloud.</li>
